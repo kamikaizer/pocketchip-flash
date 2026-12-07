@@ -1,0 +1,5 @@
+# PocketCHIP / C.H.I.P. — permite flashear sin sudo (grupo plugdev)
+# Modo FEL (Allwinner R8 / A13)
+SUBSYSTEM=="usb", ATTRS{idVendor}=="1f3a", ATTRS{idProduct}=="efe8", GROUP="plugdev", MODE="0660", SYMLINK+="usb-chip"
+# u-boot en modo fastboot
+SUBSYSTEM=="usb", ATTRS{idVendor}=="1f3a", ATTRS{idProduct}=="1010", GROUP="plugdev", MODE="0660", SYMLINK+="usb-chip-fastboot"

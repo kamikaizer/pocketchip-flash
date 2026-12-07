@@ -1,0 +1,9 @@
+# imágenes descargadas (1+ GB, no van al repo)
+images/
+*.zip
+*.zip.part
+# temporales de CHIP-tools y logs
+CHIP-tools/.new/
+CHIP-tools/.dl/
+flash.log
+config.log
