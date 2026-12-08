@@ -1,4 +1,4 @@
-# pocketchip-flash
+# pocketchip-flash 2026
 
 Revive tu **PocketCHIP** con un solo comando. El script lo flashea con **Debian Desktop (XFCE)** y lo deja listo para usar:
 
